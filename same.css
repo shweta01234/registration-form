@@ -1,0 +1,52 @@
+*
+{
+margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+body{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+}
+h1{
+  color:#2563eb;
+  font-style: italic;
+  font-size: 100px;
+  text-align: center;
+  overflow: hidden;
+  white-space: nowrap;
+border-right: 3px solid white;
+animation: typing 3s steps(30),blink 0.5s infinite
+}
+@keyframes typing {
+  from{width: 0;}
+  to{width: 100%;}
+}
+@keyframes blink {
+  50%{
+    border-color: transparent;
+  }
+}
+/* h1{
+
+animation:zoomIn 1.5s ease;
+
+}
+@keyframes zoomIn {
+  from{
+    transform: scale(0);
+
+  }
+  to{
+    transform: scale(1);
+  }
+  
+} */
